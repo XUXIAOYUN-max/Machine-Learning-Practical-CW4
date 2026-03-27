@@ -1,0 +1,23 @@
+# Core scientific stack (pin to avoid pandas/numpy binary conflicts)
+numpy==1.26.4
+pandas==2.1.4
+scipy==1.11.4
+
+# Plotting / notebook visuals
+matplotlib==3.8.4
+pillow==10.4.0
+
+# Image processing
+scikit-image==0.22.0
+opencv-python-headless==4.10.0.84
+imageio==2.34.2
+
+# Data augmentation
+albumentations==1.4.24
+
+# Progress / utilities
+tqdm==4.66.5
+PyYAML==6.0.2
+
+# Jupyter kernel support
+ipykernel==6.29.5
